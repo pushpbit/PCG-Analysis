@@ -1,6 +1,4 @@
-"""PCG manuscript reproduction and independent synthetic benchmark.
-No waveform training or clinical validation is performed. See README.
-"""
+
 import argparse, csv, json, platform, re, sys, hashlib
 from pathlib import Path
 from docx import Document
