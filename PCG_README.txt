@@ -14,15 +14,6 @@ Optional CUDA numerical cross-check (requires working CUDA PyTorch):
   python PCG_Reproduce.py --mode all --device cuda
 The simulation, bootstrap and plotting use CPU; CUDA mode checks a small sigmoid calculation on the GPU only. No neural network is trained.
 
-OUTPUTS
-PCG_Results/manuscript_original: 17 original CSV tables, 17 original image files,
- captions and figure SHA256 hashes. Values are copied from the source, not recomputed.
-PCG_Results/independent_simulation: newly computed Tables 6–17 and Figures 7–16;
- design Tables 1–5 and conceptual Figures 1–6 and 17 copied from manuscript in all mode.
- Also includes per-unit prediction/selector CSVs for all 50 conditions, complete metrics,
- paired bootstrap contrasts, calibration metrics, proxy means, ensemble and ablation data.
- run_config.json records environment and simulation assumptions.
-
 METHOD NOTES
 Independent simulations use synthetic binary labels (116/350 and 92/350 positives in test),
  separate 400-unit validation sets, shared latent noise across corruption conditions,
